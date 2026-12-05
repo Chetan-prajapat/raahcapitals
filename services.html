@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services | Raah Capitals</title>
+  <meta name="description" content="Explore Raah Capitals wealth management, financial planning, mutual fund advisory, retirement planning, insurance advisory, and strategic lending solutions." />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      var t = localStorage.getItem('raah-theme') || 'dark';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Raah Capitals Home">
+        <svg class="brand-logo-svg" viewBox="0 0 185 115" role="img" aria-label="Raah Capitals">
+          <rect class="logo-ink" x="4" y="12" width="11" height="72" rx="4" />
+          <path class="logo-stroke" d="M6 12 H58 M18 28 H62 M18 12 C48 12 48 44 18 44 L54 80" fill="none" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+          <rect class="logo-bars" x="18" y="56" width="9" height="28" rx="2.5" />
+          <rect class="logo-bars" x="30" y="68" width="9" height="16" rx="2.5" />
+          <text class="logo-ink" x="62" y="81" font-family="Plus Jakarta Sans, Montserrat, sans-serif" font-weight="800" font-size="48" letter-spacing="-1">aah</text>
+          <rect class="logo-ink" x="2" y="90" width="180" height="22" rx="2" />
+          <text class="logo-pill-text" x="92" y="106" text-anchor="middle" font-family="Plus Jakarta Sans, Montserrat, sans-serif" font-weight="700" font-size="16" letter-spacing="8">capitals</text>
+        </svg>
+      </a>
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="services.html" class="nav-link active">Services</a>
+        <a href="calculators.html" class="nav-link">Calculators</a>
+        <a href="contacts.html" class="nav-link">Contacts</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle color theme" aria-pressed="true">
+          <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <span class="theme-label-dark">Dark</span>
+          <span class="theme-label-light">Light</span>
+        </button>
+        <a href="contacts.html" class="btn btn-neopop btn-sm header-cta-desktop">Contacts</a>
+        <button type="button" id="mobile-menu-open" class="mobile-menu-btn" aria-label="Open menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-panel">
+      <div class="mobile-drawer-head">
+        <span class="font-display" style="font-weight:800;color:var(--text-heading);">RAAH CAPITALS</span>
+        <button type="button" id="mobile-menu-close" class="modal-close" aria-label="Close menu">&times;</button>
+      </div>
+      <div class="mobile-nav-list">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="services.html" class="nav-link active">Services</a>
+        <a href="calculators.html" class="nav-link">Calculators</a>
+        <a href="contacts.html" class="nav-link">Contacts</a>
+      </div>
+    </div>
+  </div>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1>Private Wealth &amp; Lending Services</h1>
+      <p>Comprehensive wealth management and loan solutions tailored for individuals, families, MSME owners, professionals, and women investors.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Comprehensive Wealth Solutions</h2>
+        </div>
+      </div>
+      <div class="cred-wealth-grid">
+        <article id="wealth-management" class="cred-card cred-card-featured" data-tilt-card>
+          <div>
+            <div class="cred-card-serial"><span>CARD 01 // CORE MANDATE</span><span>GLOBAL PORTFOLIOS</span></div>
+            <h4>Wealth Management</h4>
+            <p>Tailored investment portfolios designed to preserve and grow your assets across global markets — built around disciplined allocation and long-term compounding.</p>
+          </div>
+          <div style="margin-top:2rem;">
+            <a href="contacts.html#consultation" class="btn btn-neopop btn-sm">Schedule Review &rarr;</a>
+          </div>
+        </article>
+        <article id="financial-planning" class="cred-card">
+          <div>
+            <div class="cred-card-serial"><span>02 // ROADMAP</span><span>LIFELONG</span></div>
+            <h3>Financial Planning</h3>
+            <p>Detailed roadmaps for your lifelong financial goals — aligning cash flow, milestones, and tax efficiency.</p>
+          </div>
+          <a href="contacts.html#consultation" class="card-action-link">Book Consultation &rarr;</a>
+        </article>
+        <article id="mutual-funds" class="cred-card">
+          <div>
+            <div class="cred-card-serial"><span>03 // MUTUAL FUNDS</span><span>ARN-251250</span></div>
+            <h3>Mutual Fund Advisory</h3>
+            <p>Expert selection, management of top-performing funds across equity, debt, and hybrid categories.</p>
+          </div>
+          <a href="calculators.html#sip" class="card-action-link">Project SIP Growth &rarr;</a>
+        </article>
+        <article id="retirement-planning" class="cred-card">
+          <div>
+            <div class="cred-card-serial"><span>04 // CORPUS</span><span>INCOME</span></div>
+            <h3>Retirement Planning</h3>
+            <p>Securing your golden years with stable income streams and inflation-adjusted corpus planning.</p>
+          </div>
+          <a href="calculators.html#retirement" class="card-action-link">Plan Retirement &rarr;</a>
+        </article>
+        <article id="insurance-advisory" class="cred-card">
+          <div>
+            <div class="cred-card-serial"><span>05 // PROTECTION</span><span>98.5% SETTLED</span></div>
+            <h3>Insurance Advisory</h3>
+            <p>Risks and comprehensive coverage strategies backed by our 98.5% insurance claim settled record.</p>
+          </div>
+          <a href="contacts.html#consultation" class="card-action-link">Review Protection &rarr;</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="lending" class="section section-banded">
+    <div class="container lending-layout">
+      <div>
+        <h2 class="section-title">Empowering Your Aspirations Through Strategic Credit</h2>
+        <p class="section-sub" style="margin-top:0.75rem;">Whether it’s your dream home or a business expansion, our loan products are designed with competitive rates and flexible terms to fit your specific needs.</p>
+        <div class="credit-deck">
+          <div class="credit-card-tile"><div class="credit-tile-top"><div class="credit-tile-chip"></div><span class="credit-tile-tag">7.10% ROI</span></div><h3>Home Loans</h3><p>Lower interest rates.</p></div>
+          <div class="credit-card-tile"><div class="credit-tile-top"><div class="credit-tile-chip"></div><span class="credit-tile-tag">SECURED</span></div><h3>Mortgage Loans</h3><p>Flexible tenure options.</p></div>
+          <div class="credit-card-tile"><div class="credit-tile-top"><div class="credit-tile-chip"></div><span class="credit-tile-tag">EXPRESS</span></div><h3>Personal Loans</h3><p>Quick disbursement.</p></div>
+          <div class="credit-card-tile"><div class="credit-tile-top"><div class="credit-tile-chip"></div><span class="credit-tile-tag">MSME</span></div><h3>Business Loans</h3><p>Growth capital focused.</p></div>
+        </div>
+        <a href="calculators.html" class="btn btn-neopop">Calculate Loan Repayments &rarr;</a>
+      </div>
+      <div class="lending-photo-card">
+        <img src="assets/pen-on-notebook.png" alt="Financial credit agreement" />
+        <div class="roi-metal-badge">
+          <div><div class="roi-cap">Starting ROI for Home Loans</div></div>
+          <div class="roi-val">7.10%</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-head center">
+        <h2 class="section-title">Informed Decisions for Long-Term Goals</h2>
+      </div>
+      <div class="process-grid">
+        <div class="process-step"><div class="process-num">01 // DISCOVERY</div><h4>Goal &amp; Risk Audit</h4><p style="color:var(--text-secondary);font-size:0.92rem;margin-top:0.5rem;">Understand family milestones, liabilities, cash flows, and horizon.</p></div>
+        <div class="process-step"><div class="process-num">02 // STRATEGY</div><h4>Data-Driven Blueprint</h4><p style="color:var(--text-secondary);font-size:0.92rem;margin-top:0.5rem;">Design multi-asset investment, tax, insurance, or credit structures.</p></div>
+        <div class="process-step"><div class="process-num">03 // EXECUTION</div><h4>Seamless Onboarding</h4><p style="color:var(--text-secondary);font-size:0.92rem;margin-top:0.5rem;">Zero-friction fund allocation, policy issuance, or loan sanction.</p></div>
+        <div class="process-step"><div class="process-num">04 // STEWARDSHIP</div><h4>Decade-Long Review</h4><p style="color:var(--text-secondary);font-size:0.92rem;margin-top:0.5rem;">Periodic rebalancing and dedicated insurance claim support.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="insights" class="section section-banded">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Updates from Raah Capitals</h2>
+        </div>
+      </div>
+      <div class="cred-card" style="max-width:680px;">
+        <div class="cred-card-serial"><span>DISPATCH 01</span><span>MARKET DESK</span></div>
+        <h3>Building Resilient Wealth Through Market Cycles</h3>
+        <p>Empowering generations through strategic wealth management and ethical financial solutions. Reach out to receive quarterly market briefs and portfolio reviews.</p>
+        <a href="contacts.html" class="card-action-link">Request Briefing &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer" style="--logo-ink:#f4f4f5;--logo-bars:#ccf072;--logo-pill-text:#0b0b0e;">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo" aria-label="Raah Capitals">
+            <svg class="brand-logo-svg" viewBox="0 0 185 115" role="img" aria-label="Raah Capitals">
+              <rect class="logo-ink" x="4" y="12" width="11" height="72" rx="4" />
+              <path class="logo-stroke" d="M6 12 H58 M18 28 H62 M18 12 C48 12 48 44 18 44 L54 80" fill="none" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+              <rect class="logo-bars" x="18" y="56" width="9" height="28" rx="2.5" />
+              <rect class="logo-bars" x="30" y="68" width="9" height="16" rx="2.5" />
+              <text class="logo-ink" x="62" y="81" font-family="Plus Jakarta Sans, Montserrat, sans-serif" font-weight="800" font-size="48" letter-spacing="-1">aah</text>
+              <rect class="logo-ink" x="2" y="90" width="180" height="22" rx="2" />
+              <text class="logo-pill-text" x="92" y="106" text-anchor="middle" font-family="Plus Jakarta Sans, Montserrat, sans-serif" font-weight="700" font-size="16" letter-spacing="8">capitals</text>
+            </svg>
+          </a>
+          <p>Empowering generations through strategic wealth management and ethical financial solutions.</p>
+          <div class="footer-contact-mini">
+            <a href="tel:+918058054625">+91 80580 54625</a>
+            <a href="tel:+918094097051">809 409 7051</a>
+            <a href="mailto:info@raahcapitals.com">info@raahcapitals.com</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html#wealth-management">Wealth Management</a></li>
+            <li><a href="services.html#mutual-funds">Mutual Funds</a></li>
+            <li><a href="services.html#retirement-planning">Retirement Planning</a></li>
+            <li><a href="services.html#insurance-advisory">Insurance Advisory</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="services.html#about">About Us</a></li>
+            <li><a href="contacts.html#careers">Careers</a></li>
+            <li><a href="contacts.html">Contact</a></li>
+            <li><a href="services.html#insights">Press Room</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal &amp; Compliance</h4>
+          <ul class="footer-links">
+            <li><button type="button" data-open-modal="legal-modal" data-legal="privacy">Privacy Policy</button></li>
+            <li><button type="button" data-open-modal="legal-modal" data-legal="terms">Terms of Service</button></li>
+            <li><button type="button" data-open-modal="legal-modal" data-legal="disclaimer">Disclaimer</button></li>
+            <li><button type="button" data-open-modal="legal-modal" data-legal="sitemap">Sitemap</button></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-disclaimer">Disclaimer: Mutual fund investments are subject to market risks. Please read all scheme-related documents carefully before investing. Past performance does not guarantee future results. Investments are subject to market risks, including possible loss of principal.</p>
+        <div class="footer-meta">
+          <span class="arn-pill">AMFI Registered: ARN-251250</span>
+          <span>&copy; 2024&ndash;2026 Raah Capitals. Registered Investment Advisor.</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div id="legal-modal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <h3 data-legal-title>Regulatory Information</h3>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close">&times;</button>
+      </div>
+      <div data-legal-body style="color:var(--text-secondary);font-size:0.95rem;line-height:1.7;"></div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

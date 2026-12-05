@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculators | Raah Capitals</title>
+  <meta name="description" content="Interactive Equipment Finance Calculator, Home & Business Loan EMI Calculator, Mutual Fund SIP Planner, and Retirement Corpus Calculator by Raah Capitals." />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      var t = localStorage.getItem('raah-theme') || 'dark';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Print-Only Brand Header -->
+  <div class="print-brand-header">
+    <svg class="brand-logo-svg" viewBox="0 0 185 115" role="img" aria-label="Raah Capitals">
+      <rect class="logo-ink" x="4" y="12" width="11" height="72" rx="4" />
+      <path class="logo-stroke" d="M6 12 H58 M18 28 H62 M18 12 C48 12 48 44 18 44 L54 80" fill="none" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+      <rect class="logo-bars" x="18" y="56" width="9" height="28" rx="2.5" />
+      <rect class="logo-bars" x="30" y="68" width="9" height="16" rx="2.5" />
+      <text class="logo-ink" x="62" y="81" font-family="Plus Jakarta Sans, Montserrat, sans-serif" font-weight="800" font-size="48" letter-spacing="-1">aah</text>
+      <rect class="logo-ink" x="2" y="90" width="180" height="22" rx="2" />
+      <text class="logo-pill-text" x="92" y="106" text-anchor="middle" font-family="Plus Jakarta Sans, Montserrat, sans-serif" font-weight="700" font-size="16" letter-spacing="8">capitals</text>
+    </svg>
+    <div class="print-brand-meta">
+      <strong>Raah Capitals • Financial Calculator Summary</strong><br />
+      +91 80580 54625 | 809 409 7051 | info@raahcapitals.com<br />
+      AMFI Registered: ARN-251250
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Raah Capitals Home">
+        <svg class="brand-logo-svg" viewBox="0 0 185 115" role="img" aria-label="Raah Capitals">
+          <rect class="logo-ink" x="4" y="12" width="11" height="72" rx="4" />
+          <path class="logo-stroke" d="M6 12 H58 M18 28 H62 M18 12 C48 12 48 44 18 44 L54 80" fill="none" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+          <rect class="logo-bars" x="18" y="56" width="9" height="28" rx="2.5" />
+          <rect class="logo-bars" x="30" y="68" width="9" height="16" rx="2.5" />
+          <text class="logo-ink" x="62" y="81" font-family="Plus Jakarta Sans, Montserrat, sans-serif" font-weight="800" font-size="48" letter-spacing="-1">aah</text>
+          <rect class="logo-ink" x="2" y="90" width="180" height="22" rx="2" />
+          <text class="logo-pill-text" x="92" y="106" text-anchor="middle" font-family="Plus Jakarta Sans, Montserrat, sans-serif" font-weight="700" font-size="16" letter-spacing="8">capitals</text>
+        </svg>
+      </a>
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="calculators.html" class="nav-link active">Calculators</a>
+        <a href="contacts.html" class="nav-link">Contacts</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle color theme" aria-pressed="true">
+          <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <span class="theme-label-dark">Dark</span>
+          <span class="theme-label-light">Light</span>
+        </button>
+        <a href="contacts.html" class="btn btn-neopop btn-sm header-cta-desktop">Contacts</a>
+        <button type="button" id="mobile-menu-open" class="mobile-menu-btn" aria-label="Open menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-panel">
+      <div class="mobile-drawer-head">
+        <span class="font-display" style="font-weight:800;color:var(--text-heading);">RAAH CAPITALS</span>
+        <button type="button" id="mobile-menu-close" class="modal-close" aria-label="Close menu">&times;</button>
+      </div>
+      <div class="mobile-nav-list">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="calculators.html" class="nav-link active">Calculators</a>
+        <a href="contacts.html" class="nav-link">Contacts</a>
+      </div>
+    </div>
+  </div>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1>Interactive Financial Calculators</h1>
+      <p>Model equipment financing, home and business loan EMIs, systematic mutual fund investments (SIP), and retirement goals in real time.</p>
+    </div>
+  </section>
+
+  <section id="calculators-suite" class="section print-calc-section" data-tabs>
+    <div class="container">
+      <div class="tab-bar" role="tablist">
+        <button type="button" class="tab-btn active" data-tab-target="equipment">Equipment Finance</button>
+        <button type="button" class="tab-btn" data-tab-target="emi">Loan EMI</button>
+        <button type="button" class="tab-btn" data-tab-target="sip" id="sip">SIP Wealth</button>
+        <button type="button" class="tab-btn" data-tab-target="retirement" id="retirement">Retirement Corpus</button>
+      </div>
+
+      <div class="tab-panel active" data-tab-panel="equipment">
+        <div class="calc-terminal" data-equipment-calc>
+          <div class="calc-terminal-bar">
+            <h3>Equipment Finance Calculator</h3>
+            <button type="button" class="calc-print-btn" data-calc-print>Print</button>
+          </div>
+          <div class="calc-body">
+            <div class="calc-controls">
+              <div>
+                <div class="calc-field-head">
+                  <label>Loan Amount</label>
+                  <div class="calc-input-wrap"><span>₹</span><input type="number" class="calc-num-input" data-calc="amount-input" min="1000" max="1000000" step="500" value="10000" /></div>
+                </div>
+                <input type="range" class="calc-range" data-calc="amount-range" min="1000" max="1000000" step="500" value="10000" />
+              </div>
+              <div>
+                <div class="calc-field-head">
+                  <label>No. of Payments</label>
+                  <div class="calc-input-wrap"><input type="number" class="calc-num-input" data-calc="payments-input" min="12" max="84" step="1" value="12" /><span>installments</span></div>
+                </div>
+                <input type="range" class="calc-range" data-calc="payments-range" min="12" max="84" step="1" value="12" />
+              </div>
+              <div class="calc-select-row">
+                <div>
+                  <label class="calc-select-label">Payment Frequency</label>
+                  <select class="calc-select" data-calc="frequency">
+                    <option value="Monthly" selected>Monthly</option>
+                    <option value="Quarterly">Quarterly</option>
+                    <option value="Yearly">Yearly</option>
+                    <option value="Weekly">Weekly</option>
+                    <option value="Fortnightly">Fortnightly</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="calc-select-label">Payment Mode</label>
+                  <select class="calc-select" data-calc="mode">
+                    <option value="In Advance">In Advance</option>
+                    <option value="In Arrears" selected>In Arrears</option>
+                  </select>
+                </div>
+              </div>
+              <div>
+                <div class="calc-field-head">
+                  <label>Interest Rate</label>
+                  <div class="calc-input-wrap"><input type="number" class="calc-num-input" data-calc="rate-input" min="1.25" max="15" step="0.25" value="7.50" /><span>%</span></div>
+                </div>
+                <input type="range" class="calc-range" data-calc="rate-range" min="1.25" max="15" step="0.25" value="7.50" />
+              </div>
+            </div>
+            <div class="calc-results">
+              <div class="calc-primary-metric">
+                <div class="label" data-out="payment-label">Monthly Payment</div>
+                <div class="amount" data-out="payment-amount">₹867.57</div>
+                <div class="sub" data-out="payment-sub">Monthly for 1 Year(s)</div>
+              </div>
+              <div class="calc-breakdown-grid">
+                <div class="calc-stat-box"><div class="label">Total interest payable</div><div class="val" data-out="interest">₹410.84</div><div style="font-size:0.76rem;color:#71717a;" data-out="interest-sub">over 1 Year(s)</div></div>
+                <div class="calc-stat-box"><div class="label">Total Repayment</div><div class="val" data-out="total">₹10,410.84</div></div>
+              </div>
+            </div>
+          </div>
+          <div class="calc-disclaimer">
+            <h4>Calculator Disclaimer</h4>
+            <p>The repayment amount shown using this calculator is an estimate, based on information you have provided. It is provided for illustrative purposes only and actual repayment amounts may vary. To find out actual repayment amounts, contact us. This calculation does not constitute a quote, loan approval, agreement or advice by Raah Capitals. It does not take into account your personal or financial circumstances.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-panel" data-tab-panel="emi">
+        <div class="calc-terminal" id="emi-suite-calc">
+          <div class="calc-terminal-bar">
+            <h3>Home &amp; Business Loan EMI Calculator</h3>
+            <button type="button" class="calc-print-btn" onclick="window.print()">Print</button>
+          </div>
+          <div class="calc-body">
+            <div class="calc-controls">
+              <div>
+                <div class="calc-field-head">
+                  <label for="emi-amount-input">Loan Amount</label>
+                  <div class="calc-input-wrap"><span>₹</span><input id="emi-amount-input" type="number" class="calc-num-input" value="2500000" min="100000" max="50000000" /></div>
+                </div>
+                <input id="emi-amount-range" type="range" class="calc-range" min="100000" max="50000000" step="50000" value="2500000" />
+              </div>
+              <div>
+                <div class="calc-field-head">
+                  <label for="emi-rate-input">Interest Rate (p.a.)</label>
+                  <div class="calc-input-wrap"><input id="emi-rate-input" type="number" class="calc-num-input" value="7.10" min="5" max="18" step="0.1" /><span>%</span></div>
+                </div>
+                <input id="emi-rate-range" type="range" class="calc-range" min="5" max="18" step="0.1" value="7.10" />
+              </div>
+              <div>
+                <div class="calc-field-head">
+                  <label for="emi-tenure-input">Tenure (Years)</label>
+                  <div class="calc-input-wrap"><input id="emi-tenure-input" type="number" class="calc-num-input" value="20" min="1" max="30" /><span>yrs</span></div>
+                </div>
+                <input id="emi-tenure-range" type="range" class="calc-range" min="1" max="30" step="1" value="20" />
+              </div>
+            </div>
+            <div class="calc-results">
+              <div class="calc-primary-metric">
+                <div class="label">Estimated Monthly EMI</div>
+                <div class="amount" id="emi-out-monthly">₹19,533</div>
+              </div>
+              <div class="calc-breakdown-grid">
+                <div class="calc-stat-box"><div class="label">Total Interest</div><div class="val" id="emi-out-interest">₹21,87,891</div></div>
+                <div class="calc-stat-box"><div class="label">Total Payable</div><div class="val" id="emi-out-total">₹46,87,891</div></div>
+              </div>
+              <div class="calc-ratio-bar"><div class="calc-ratio-principal" id="emi-bar-p" style="width:53%;"></div><div class="calc-ratio-interest" id="emi-bar-i" style="width:47%;"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-panel" data-tab-panel="sip">
+        <div class="calc-terminal" id="sip-suite-calc">
+          <div class="calc-terminal-bar">
+            <h3>Mutual Fund SIP Growth Calculator</h3>
+            <button type="button" class="calc-print-btn" onclick="window.print()">Print</button>
+          </div>
+          <div class="calc-body">
+            <div class="calc-controls">
+              <div>
+                <div class="calc-field-head">
+                  <label for="sip-amount-input">Monthly SIP Investment</label>
+                  <div class="calc-input-wrap"><span>₹</span><input id="sip-amount-input" type="number" class="calc-num-input" value="15000" min="500" max="500000" /></div>
+                </div>
+                <input id="sip-amount-range" type="range" class="calc-range" min="500" max="500000" step="500" value="15000" />
+              </div>
+              <div>
+                <div class="calc-field-head">
+                  <label for="sip-rate-input">Expected Annual Return</label>
+                  <div class="calc-input-wrap"><input id="sip-rate-input" type="number" class="calc-num-input" value="12" min="4" max="24" step="0.5" /><span>%</span></div>
+                </div>
+                <input id="sip-rate-range" type="range" class="calc-range" min="4" max="24" step="0.5" value="12" />
+              </div>
+              <div>
+                <div class="calc-field-head">
+                  <label for="sip-years-input">Investment Horizon</label>
+                  <div class="calc-input-wrap"><input id="sip-years-input" type="number" class="calc-num-input" value="15" min="1" max="40" /><span>yrs</span></div>
+                </div>
+                <input id="sip-years-range" type="range" class="calc-range" min="1" max="40" step="1" value="15" />
+              </div>
+            </div>
+            <div class="calc-results">
+              <div class="calc-primary-metric">
+                <div class="label">Projected Corpus</div>
+                <div class="amount" id="sip-out-fv">₹75,68,640</div>
+              </div>
+              <div class="calc-breakdown-grid">
+                <div class="calc-stat-box"><div class="label">Total Invested</div><div class="val" id="sip-out-invested">₹27,00,000</div></div>
+                <div class="calc-stat-box"><div class="label">Estimated Gains</div><div class="val" id="sip-out-gains">₹48,68,640</div></div>
+              </div>
+              <div class="calc-ratio-bar"><div class="calc-ratio-principal" id="sip-bar-p" style="width:36%;"></div><div class="calc-ratio-interest" id="sip-bar-i" style="width:64%;"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-panel" data-tab-panel="retirement">
+        <div class="calc-terminal" id="retire-suite-calc">
+          <div class="calc-terminal-bar">
+            <h3>Retirement Corpus Estimator</h3>
+            <button type="button" class="calc-print-btn" onclick="window.print()">Print</button>
+          </div>
+          <div class="calc-body">
+            <div class="calc-controls">
+              <div>
+                <div class="calc-field-head">
+                  <label for="ret-age-input">Current Age</label>
+                  <div class="calc-input-wrap"><input id="ret-age-input" type="number" class="calc-num-input" value="32" min="18" max="65" /><span>yrs</span></div>
+                </div>
+                <input id="ret-age-range" type="range" class="calc-range" min="18" max="65" step="1" value="32" />
+              </div>
+              <div>
+                <div class="calc-field-head">
+                  <label for="ret-target-input">Target Retirement Age</label>
+                  <div class="calc-input-wrap"><input id="ret-target-input" type="number" class="calc-num-input" value="60" min="40" max="75" /><span>yrs</span></div>
+                </div>
+                <input id="ret-target-range" type="range" class="calc-range" min="40" max="75" step="1" value="60" />
+              </div>
+              <div>
+                <div class="calc-field-head">
+                  <label for="ret-expense-input">Current Monthly Expenses</label>
+                  <div class="calc-input-wrap"><span>₹</span><input id="ret-expense-input" type="number" class="calc-num-input" value="60000" min="15000" max="1000000" /></div>
+                </div>
+                <input id="ret-expense-range" type="range" class="calc-range" min="15000" max="1000000" step="5000" value="60000" />
+              </div>
+            </div>
+            <div class="calc-results">
+              <div class="calc-primary-metric">
+                <div class="label">Target Retirement Corpus (6% Inflation)</div>
+                <div class="amount" id="ret-out-corpus">₹9,20,00,000</div>
+              </div>
+              <div class="calc-breakdown-grid">
+                <div class="calc-stat-box"><div class="label">Monthly Expense at Retirement</div><div class="val" id="ret-out-monthly">₹3,06,701</div></div>
+                <div class="calc-stat-box"><div class="label">Suggested Monthly SIP (@11%)</div><div class="val" id="ret-out-sip">₹40,210</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer" style="--logo-ink:#f4f4f5;--logo-bars:#ccf072;--logo-pill-text:#0b0b0e;">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo" aria-label="Raah Capitals">
+            <svg class="brand-logo-svg" viewBox="0 0 185 115" role="img" aria-label="Raah Capitals">
+              <rect class="logo-ink" x="4" y="12" width="11" height="72" rx="4" />
+              <path class="logo-stroke" d="M6 12 H58 M18 28 H62 M18 12 C48 12 48 44 18 44 L54 80" fill="none" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+              <rect class="logo-bars" x="18" y="56" width="9" height="28" rx="2.5" />
+              <rect class="logo-bars" x="30" y="68" width="9" height="16" rx="2.5" />
+              <text class="logo-ink" x="62" y="81" font-family="Plus Jakarta Sans, Montserrat, sans-serif" font-weight="800" font-size="48" letter-spacing="-1">aah</text>
+              <rect class="logo-ink" x="2" y="90" width="180" height="22" rx="2" />
+              <text class="logo-pill-text" x="92" y="106" text-anchor="middle" font-family="Plus Jakarta Sans, Montserrat, sans-serif" font-weight="700" font-size="16" letter-spacing="8">capitals</text>
+            </svg>
+          </a>
+          <p>Empowering generations through strategic wealth management and ethical financial solutions.</p>
+          <div class="footer-contact-mini">
+            <a href="tel:+918058054625">+91 80580 54625</a>
+            <a href="tel:+918094097051">809 409 7051</a>
+            <a href="mailto:info@raahcapitals.com">info@raahcapitals.com</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html#wealth-management">Wealth Management</a></li>
+            <li><a href="services.html#mutual-funds">Mutual Funds</a></li>
+            <li><a href="services.html#retirement-planning">Retirement Planning</a></li>
+            <li><a href="services.html#insurance-advisory">Insurance Advisory</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="services.html#about">About Us</a></li>
+            <li><a href="contacts.html#careers">Careers</a></li>
+            <li><a href="contacts.html">Contact</a></li>
+            <li><a href="services.html#insights">Press Room</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal &amp; Compliance</h4>
+          <ul class="footer-links">
+            <li><button type="button" data-open-modal="legal-modal" data-legal="privacy">Privacy Policy</button></li>
+            <li><button type="button" data-open-modal="legal-modal" data-legal="terms">Terms of Service</button></li>
+            <li><button type="button" data-open-modal="legal-modal" data-legal="disclaimer">Disclaimer</button></li>
+            <li><button type="button" data-open-modal="legal-modal" data-legal="sitemap">Sitemap</button></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-disclaimer">Disclaimer: Mutual fund investments are subject to market risks. Please read all scheme-related documents carefully before investing. Past performance does not guarantee future results. Investments are subject to market risks, including possible loss of principal.</p>
+        <div class="footer-meta">
+          <span class="arn-pill">AMFI Registered: ARN-251250</span>
+          <span>&copy; 2024&ndash;2026 Raah Capitals. Registered Investment Advisor.</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div id="legal-modal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <h3 data-legal-title>Regulatory Information</h3>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close">&times;</button>
+      </div>
+      <div data-legal-body style="color:var(--text-secondary);font-size:0.95rem;line-height:1.7;"></div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raah Capitals | Private Wealth &amp; Strategic Credit</title>
+  <meta name="description" content="Comprehensive wealth management and loan solutions tailored for individuals, families, and businesses. AMFI Registered: ARN-251250." />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      var t = localStorage.getItem('raah-theme') || 'dark';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Print-Only Brand Header (Logo + Advisory Metadata) -->
+  <div class="print-brand-header">
+    <svg class="brand-logo-svg" viewBox="0 0 185 115" role="img" aria-label="Raah Capitals">
+      <rect class="logo-ink" x="4" y="12" width="11" height="72" rx="4" />
+      <path class="logo-stroke" d="M6 12 H58 M18 28 H62 M18 12 C48 12 48 44 18 44 L54 80" fill="none" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+      <rect class="logo-bars" x="18" y="56" width="9" height="28" rx="2.5" />
+      <rect class="logo-bars" x="30" y="68" width="9" height="16" rx="2.5" />
+      <text class="logo-ink" x="62" y="81" font-family="Plus Jakarta Sans, Montserrat, sans-serif" font-weight="800" font-size="48" letter-spacing="-1">aah</text>
+      <rect class="logo-ink" x="2" y="90" width="180" height="22" rx="2" />
+      <text class="logo-pill-text" x="92" y="106" text-anchor="middle" font-family="Plus Jakarta Sans, Montserrat, sans-serif" font-weight="700" font-size="16" letter-spacing="8">capitals</text>
+    </svg>
+    <div class="print-brand-meta">
+      <strong>Raah Capitals • Financial Calculator Summary</strong><br />
+      +91 80580 54625 | 809 409 7051 | info@raahcapitals.com<br />
+      AMFI Registered: ARN-251250
+    </div>
+  </div>
+
+  <!-- Glass Header (No Utility Bar; Uniform Adaptive Brand Logo) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Raah Capitals Home">
+        <svg class="brand-logo-svg" viewBox="0 0 185 115" role="img" aria-label="Raah Capitals">
+          <rect class="logo-ink" x="4" y="12" width="11" height="72" rx="4" />
+          <path class="logo-stroke" d="M6 12 H58 M18 28 H62 M18 12 C48 12 48 44 18 44 L54 80" fill="none" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+          <rect class="logo-bars" x="18" y="56" width="9" height="28" rx="2.5" />
+          <rect class="logo-bars" x="30" y="68" width="9" height="16" rx="2.5" />
+          <text class="logo-ink" x="62" y="81" font-family="Plus Jakarta Sans, Montserrat, sans-serif" font-weight="800" font-size="48" letter-spacing="-1">aah</text>
+          <rect class="logo-ink" x="2" y="90" width="180" height="22" rx="2" />
+          <text class="logo-pill-text" x="92" y="106" text-anchor="middle" font-family="Plus Jakarta Sans, Montserrat, sans-serif" font-weight="700" font-size="16" letter-spacing="8">capitals</text>
+        </svg>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="calculators.html" class="nav-link">Calculators</a>
+        <a href="contacts.html" class="nav-link">Contacts</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle color theme" aria-pressed="true">
+          <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <span class="theme-label-dark">Dark</span>
+          <span class="theme-label-light">Light</span>
+        </button>
+
+        <a href="contacts.html" class="btn btn-neopop btn-sm header-cta-desktop">Contacts</a>
+
+        <button type="button" id="mobile-menu-open" class="mobile-menu-btn" aria-label="Open menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-panel">
+      <div class="mobile-drawer-head">
+        <span class="font-display" style="font-weight:800;color:var(--text-heading);">RAAH CAPITALS</span>
+        <button type="button" id="mobile-menu-close" class="modal-close" aria-label="Close menu">&times;</button>
+      </div>
+      <div class="mobile-nav-list">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="calculators.html" class="nav-link">Calculators</a>
+        <a href="contacts.html" class="nav-link">Contacts</a>
+      </div>
+      <button type="button" class="btn btn-neopop" data-open-modal="consultation-modal">Get Started</button>
+    </div>
+  </div>
+
+  <!-- Section 1: Hero — Editorial Luxury + 3D Interactive Metallic Card -->
+  <section class="hero">
+    <div class="hero-glow"></div>
+    <div class="container hero-grid">
+      <div>
+        <h1 class="hero-title">
+          Your Path to <span class="lime-pop">Financial Growth</span> &amp; <span class="gold-italic">Security</span>
+        </h1>
+        <p class="hero-desc">
+          Comprehensive wealth management and loan solutions tailored for individuals, families, and businesses. We guide you through every milestone with expert precision.
+        </p>
+
+        <div class="hero-ctas">
+          <button type="button" class="btn btn-neopop" data-open-modal="consultation-modal">
+            <span>Get Started</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </button>
+          <a href="#wealth-solutions" class="btn btn-obsidian">View Our Services</a>
+        </div>
+
+        <div class="hero-contact-inline">
+          <a href="tel:+918058054625">+91 80580 54625</a>
+          <a href="tel:+918094097051">809 409 7051</a>
+          <a href="mailto:info@raahcapitals.com">info@raahcapitals.com</a>
+          <span class="font-mono" style="color:var(--accent-gold);font-weight:700;">ARN-251250</span>
+        </div>
+
+        <div class="hero-stats-strip">
+          <div class="hero-stat-pill">
+            <strong data-count-to="10" data-decimals="0" data-suffix="+">0+</strong>
+            <span>Years Exp</span>
+          </div>
+          <div class="hero-stat-pill">
+            <strong data-count-to="2" data-decimals="0" data-suffix="k+">0k+</strong>
+            <span>Clients</span>
+          </div>
+          <div class="hero-stat-pill">
+            <strong data-count-to="200" data-decimals="0" data-suffix="k+">0k+</strong>
+            <span>AUM</span>
+          </div>
+          <div class="hero-stat-pill">
+            <strong data-count-to="98.5" data-decimals="1" data-suffix="%">0.0%</strong>
+            <span>Claims Settled</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive 3D CRED-Style Metal Card Deck -->
+      <div class="card-stage">
+        <div class="metal-card" data-tilt-card>
+          <div class="metal-card-top">
+            <div class="metal-chip" aria-hidden="true"></div>
+            <span class="metal-tier">RAAH Capitals</span>
+          </div>
+          <div class="metal-card-mid">
+            <div class="metal-card-label">AMFI REGISTERED ADVISORY</div>
+            <div class="metal-card-number">ARN &bull; 2512 &bull; 50</div>
+          </div>
+          <div class="metal-card-foot">
+            <div class="metal-meta">
+              <small>HOME LOAN ROI</small>
+              <strong>7.10% ONWARDS</strong>
+            </div>
+            <div class="metal-meta" style="text-align:right;">
+              <small>WEALTH &amp; CREDIT</small>
+              <strong>RAAH CAPITALS</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-deck-secondary">
+          <div class="tactile-mini-card">
+            <div>
+              <div class="k">Home Loans</div>
+              <div class="v">7.10%</div>
+            </div>
+            <span style="font-size:0.75rem;color:var(--accent-gold);font-family:'JetBrains Mono',monospace;">ROI</span>
+          </div>
+          <div class="tactile-mini-card">
+            <div>
+              <div class="k">Claim Ratio</div>
+              <div class="v">98.5%</div>
+            </div>
+            <span style="font-size:0.75rem;color:var(--accent-primary);font-family:'JetBrains Mono',monospace;">SETTLED</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Our Expertise / Comprehensive Wealth Solutions -->
+  <section id="wealth-solutions" class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Comprehensive Wealth Solutions</h2>
+        </div>
+        <p class="section-sub">Precision-engineered portfolios, tax-aware planning, and full-spectrum risk coverage designed as tactile advisory cards.</p>
+      </div>
+
+      <div class="cred-wealth-grid">
+        <article class="cred-card cred-card-featured" data-tilt-card>
+          <div>
+            <div class="cred-card-serial">
+              <span>CORE MANDATE</span>
+              <span>GLOBAL PORTFOLIOS</span>
+            </div>
+            <h4>Wealth Management</h4>
+            <p>Tailored investment portfolios designed to preserve and grow your assets across global markets.</p>
+          </div>
+          <div style="margin-top:2rem;">
+            <a href="services.html#wealth-management" class="btn btn-neopop btn-sm">Explore Wealth Card &rarr;</a>
+          </div>
+        </article>
+
+        <article class="cred-card">
+          <div>
+            <div class="cred-card-serial"><span>ROADMAP</span><span>LIFELONG</span></div>
+            <h3>Financial Planning</h3>
+            <p>Detailed roadmaps for your lifelong financial goals.</p>
+          </div>
+          <a href="services.html#financial-planning" class="card-action-link">Inspect Plan &rarr;</a>
+        </article>
+
+        <article class="cred-card">
+          <div>
+            <div class="cred-card-serial"><span>EQUITY &amp; DEBT</span><span>ARN-251250</span></div>
+            <h3>Mutual Fund Advisory</h3>
+            <p>Expert selection, management of top-performing funds.</p>
+          </div>
+          <a href="services.html#mutual-funds" class="card-action-link">View Funds &rarr;</a>
+        </article>
+
+        <article class="cred-card">
+          <div>
+            <div class="cred-card-serial"><span>CORPUS</span><span>INCOME</span></div>
+            <h3>Retirement Planning</h3>
+            <p>Securing your golden years with stable income streams.</p>
+          </div>
+          <a href="services.html#retirement-planning" class="card-action-link">Plan Corpus &rarr;</a>
+        </article>
+
+        <article class="cred-card">
+          <div>
+            <div class="cred-card-serial"><span>PROTECTION</span><span>98.5% SETTLED</span></div>
+            <h3>Insurance Advisory</h3>
+            <p>Risks and comprehensive coverage strategies.</p>
+          </div>
+          <a href="services.html#insurance-advisory" class="card-action-link">Check Coverage &rarr;</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Trading Charts, Gold Matka & Chandi Matka Metal Cards -->
+  <section id="markets-bullion" class="section section-banded">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Market Charts &amp; Bullion Cards</h2>
+        </div>
+        <p class="section-sub">Interactive trading momentum alongside Gold and Silver precious metal allocation cards for multi-asset diversification.</p>
+      </div>
+
+      <div class="markets-deck">
+        <!-- Card 1: Interactive Trading Chart Card -->
+        <article class="market-metal-card market-card-chart" data-tilt-card data-trading-card>
+          <div class="market-card-top">
+            <span class="market-badge">TRADING | EQUITY INDEX</span>
+            <div class="market-tf-tabs" role="tablist" aria-label="Chart timeframe">
+              <button type="button" class="market-tf-btn active" data-tf="1D">1D</button>
+              <button type="button" class="market-tf-btn" data-tf="1W">1W</button>
+              <button type="button" class="market-tf-btn" data-tf="1M">1M</button>
+              <button type="button" class="market-tf-btn" data-tf="1Y">1Y</button>
+            </div>
+          </div>
+
+          <div class="market-price-row">
+            <div class="title">Market Trading Chart</div>
+            <div>
+              <span class="price" data-chart-value>25,865.40</span>
+              <span class="market-delta" data-chart-delta>+1.42%</span>
+            </div>
+          </div>
+
+          <div class="trading-svg-wrap">
+            <svg class="trading-svg" viewBox="0 0 320 120" preserveAspectRatio="none" aria-label="Trading performance chart">
+              <defs>
+                <linearGradient id="tradingGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#ccf072" stop-opacity="0.42" />
+                  <stop offset="100%" stop-color="#ccf072" stop-opacity="0.0" />
+                </linearGradient>
+              </defs>
+              <line x1="0" y1="30" x2="320" y2="30" stroke="rgba(255,255,255,0.08)" stroke-dasharray="3 3" />
+              <line x1="0" y1="60" x2="320" y2="60" stroke="rgba(255,255,255,0.08)" stroke-dasharray="3 3" />
+              <line x1="0" y1="90" x2="320" y2="90" stroke="rgba(255,255,255,0.08)" stroke-dasharray="3 3" />
+              <path data-chart-area d="M 0 88 L 36 82 L 72 86 L 108 66 L 144 70 L 180 54 L 216 58 L 252 38 L 288 42 L 320 22 L 320 118 L 0 118 Z" fill="url(#tradingGrad)" />
+              <path data-chart-line d="M 0 88 L 36 82 L 72 86 L 108 66 L 144 70 L 180 54 L 216 58 L 252 38 L 288 42 L 320 22" fill="none" stroke="#ccf072" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+
+          <div class="market-card-foot">
+            <span>SIP &amp; Equity Allocation Desk</span>
+            <a href="calculators.html#sip" style="color:#ccf072;font-weight:700;">Model SIP &rarr;</a>
+          </div>
+        </article>
+
+        <!-- Card 2: Gold Matka (24K Bullion Card) -->
+        <article class="market-metal-card market-card-gold" data-tilt-card>
+          <div class="market-card-top">
+            <span class="market-badge" style="color:#f6d57f;border-color:rgba(246,213,127,0.4);">24K • 999 PURITY</span>
+            <span class="font-mono" style="font-size:0.75rem;color:#ccf072;">+14.8% YoY</span>
+          </div>
+
+          <div class="matka-emblem-row">
+            <div class="market-price-row">
+              <div class="title">Gold</div>
+              <div class="price" style="color:#f8dc8c;">₹76,450<span style="font-size:0.85rem;color:#e4e4e7;"> / 10g</span></div>
+            </div>
+            <div class="matka-pot-box" aria-hidden="true">
+              <svg width="44" height="44" viewBox="0 0 64 64" fill="none">
+                <defs>
+                  <linearGradient id="goldPot" x1="10" y1="12" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#fff1b8" />
+                    <stop offset="48%" stop-color="#eab308" />
+                    <stop offset="100%" stop-color="#92600a" />
+                  </linearGradient>
+                </defs>
+                <ellipse cx="32" cy="18" rx="13" ry="5" fill="#fde68a" />
+                <path d="M21 18 C21 24 12 28 12 40 C12 51 20 56 32 56 C44 56 52 51 52 40 C52 28 43 24 43 18 Z" fill="url(#goldPot)" />
+                <ellipse cx="32" cy="17" rx="9" ry="2.8" fill="#78350f" />
+                <path d="M24 38 C24 35 28 33 32 33" stroke="#fef9c3" stroke-width="2.2" stroke-linecap="round" />
+              </svg>
+            </div>
+          </div>
+
+          <svg class="matka-sparkline" viewBox="0 0 240 58" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M 0 46 Q 40 42 75 34 T 150 24 T 240 10" fill="none" stroke="#fde047" stroke-width="2.5" stroke-linecap="round" />
+          </svg>
+
+          <div class="market-card-foot">
+            <span>Sovereign Gold &amp; ETF Hedging</span>
+            <button type="button" data-open-modal="consultation-modal" style="background:none;border:none;color:#fde68a;font-weight:700;cursor:pointer;">Invest &rarr;</button>
+          </div>
+        </article>
+
+        <!-- Card 3: Chandi Matka (999 Fine Silver Card) -->
+        <article class="market-metal-card market-card-silver" data-tilt-card>
+          <div class="market-card-top">
+            <span class="market-badge" style="color:#e2e8f0;border-color:rgba(226,232,240,0.4);">999 FINE SILVER</span>
+            <span class="font-mono" style="font-size:0.75rem;color:#ccf072;">+18.2% YoY</span>
+          </div>
+
+          <div class="matka-emblem-row">
+            <div class="market-price-row">
+              <div class="title">Silver</div>
+              <div class="price" style="color:#f1f5f9;">₹92,800<span style="font-size:0.85rem;color:#cbd5e1;"> / kg</span></div>
+            </div>
+            <div class="matka-pot-box" aria-hidden="true">
+              <svg width="44" height="44" viewBox="0 0 64 64" fill="none">
+                <defs>
+                  <linearGradient id="silverPot" x1="10" y1="12" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#ffffff" />
+                    <stop offset="50%" stop-color="#cbd5e1" />
+                    <stop offset="100%" stop-color="#64748b" />
+                  </linearGradient>
+                </defs>
+                <ellipse cx="32" cy="18" rx="13" ry="5" fill="#f8fafc" />
+                <path d="M21 18 C21 24 12 28 12 40 C12 51 20 56 32 56 C44 56 52 51 52 40 C52 28 43 24 43 18 Z" fill="url(#silverPot)" />
+                <ellipse cx="32" cy="17" rx="9" ry="2.8" fill="#334155" />
+                <path d="M24 38 C24 35 28 33 32 33" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" />
+              </svg>
+            </div>
+          </div>
+
+          <svg class="matka-sparkline" viewBox="0 0 240 58" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M 0 48 Q 45 45 85 38 T 165 20 T 240 8" fill="none" stroke="#e2e8f0" stroke-width="2.5" stroke-linecap="round" />
+          </svg>
+
+          <div class="market-card-foot">
+            <span>Silver Bullion &amp; Commodity Reserve</span>
+            <button type="button" data-open-modal="consultation-modal" style="background:none;border:none;color:#f1f5f9;font-weight:700;cursor:pointer;">Invest &rarr;</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Interactive Equipment Finance Calculator Terminal (Print Target) -->
+  <section id="equipment-calculator" class="section print-calc-section">
+    <div class="container">
+      <div class="section-head center">
+        <h2 class="section-title">Feel free to use our Equipment Finance Calculator</h2>
+        <p class="section-sub">Real-time installment modeling across frequencies and In Advance / In Arrears payment modes.</p>
+      </div>
+
+      <div class="calc-terminal" data-equipment-calc>
+        <div class="calc-terminal-bar">
+          <h3>Equipment Finance Calculator</h3>
+          <div style="display:flex;align-items:center;gap:0.75rem;">
+            <a href="calculators.html" class="calc-print-btn no-print">All Calculators</a>
+            <button type="button" class="calc-print-btn" data-calc-print>Print</button>
+          </div>
+        </div>
+
+        <div class="calc-body">
+          <div class="calc-controls">
+            <div>
+              <div class="calc-field-head">
+                <label for="eq-amount-input">Loan Amount</label>
+                <div class="calc-input-wrap">
+                  <span>₹</span>
+                  <input id="eq-amount-input" type="number" class="calc-num-input" data-calc="amount-input" min="1000" max="1000000" step="500" value="10000" />
+                </div>
+              </div>
+              <input type="range" class="calc-range" data-calc="amount-range" min="1000" max="1000000" step="500" value="10000" aria-label="Loan Amount" />
+              <div class="calc-range-limits"><span>₹1,000</span><span>₹10,00,000</span></div>
+            </div>
+
+            <div>
+              <div class="calc-field-head">
+                <label for="eq-payments-input">No. of Payments</label>
+                <div class="calc-input-wrap">
+                  <input id="eq-payments-input" type="number" class="calc-num-input" data-calc="payments-input" min="12" max="84" step="1" value="12" />
+                  <span>installments</span>
+                </div>
+              </div>
+              <input type="range" class="calc-range" data-calc="payments-range" min="12" max="84" step="1" value="12" aria-label="No. of Payments" />
+              <div class="calc-range-limits"><span>12</span><span>84</span></div>
+            </div>
+
+            <div class="calc-select-row">
+              <div>
+                <label for="eq-frequency" class="calc-select-label">Payment Frequency</label>
+                <select id="eq-frequency" class="calc-select" data-calc="frequency">
+                  <option value="Monthly" selected>Monthly</option>
+                  <option value="Quarterly">Quarterly</option>
+                  <option value="Yearly">Yearly</option>
+                  <option value="Weekly">Weekly</option>
+                  <option value="Fortnightly">Fortnightly</option>
+                </select>
+              </div>
+              <div>
+                <label for="eq-mode" class="calc-select-label">Payment Mode</label>
+                <select id="eq-mode" class="calc-select" data-calc="mode">
+                  <option value="In Advance">In Advance</option>
+                  <option value="In Arrears" selected>In Arrears</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <div class="calc-field-head">
+                <label for="eq-rate-input">Interest Rate</label>
+                <div class="calc-input-wrap">
+                  <input id="eq-rate-input" type="number" class="calc-num-input" data-calc="rate-input" min="1.25" max="15.00" step="0.25" value="7.50" />
+                  <span>%</span>
+                </div>
+              </div>
+              <input type="range" class="calc-range" data-calc="rate-range" min="1.25" max="15.00" step="0.25" value="7.50" aria-label="Interest Rate" />
+              <div class="calc-range-limits"><span>1.25%</span><span>15.00%</span></div>
+            </div>
+          </div>
+
+          <div class="calc-results">
+            <div class="calc-primary-metric">
+              <div class="label" data-out="payment-label">Monthly Payment</div>
+              <div class="amount" data-out="payment-amount">₹867.57</div>
+              <div class="sub" data-out="payment-sub">Monthly for 1 Year(s)</div>
+            </div>
+
+            <div class="calc-breakdown-grid">
+              <div class="calc-stat-box">
+                <div class="label">Total interest payable</div>
+                <div class="val" data-out="interest">₹410.84</div>
+                <div style="font-size:0.76rem;color:#71717a;" data-out="interest-sub">over 1 Year(s)</div>
+              </div>
+              <div class="calc-stat-box">
+                <div class="label">Total Repayment</div>
+                <div class="val" data-out="total">₹10,410.84</div>
+                <div style="font-size:0.76rem;color:#71717a;">Principal + Interest</div>
+              </div>
+            </div>
+
+            <div class="calc-stat-box">
+              <div class="label">Principal vs. Interest Share</div>
+              <div class="calc-ratio-bar">
+                <div class="calc-ratio-principal" data-out="bar-principal" style="width:96.1%;"></div>
+                <div class="calc-ratio-interest" data-out="bar-interest" style="width:3.9%;"></div>
+              </div>
+              <div class="calc-ratio-legend">
+                <span>Principal <strong data-out="principal-pct">96.1%</strong></span>
+                <span>Interest <strong data-out="interest-pct">3.9%</strong></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="calc-disclaimer">
+          <h4>Calculator Disclaimer</h4>
+          <p>The repayment amount shown using this calculator is an estimate, based on information you have provided. It is provided for illustrative purposes only and actual repayment amounts may vary. To find out actual repayment amounts, contact us. This calculation does not constitute a quote, loan approval, agreement or advice by Raah Capitals. It does not take into account your personal or financial circumstances.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Lending Solutions — Credit Card Deck -->
+  <section id="lending-solutions" class="section section-banded">
+    <div class="container lending-layout">
+      <div>
+        <h2 class="section-title">Empowering Your Aspirations Through Strategic Credit</h2>
+        <p class="section-sub" style="margin-top:0.75rem;">
+          Whether it’s your dream home or a business expansion, our loan products are designed with competitive rates and flexible terms to fit your specific needs.
+        </p>
+
+        <div class="credit-deck">
+          <div class="credit-card-tile">
+            <div class="credit-tile-top"><div class="credit-tile-chip"></div><span class="credit-tile-tag">7.10% ROI</span></div>
+            <h3>Home Loans</h3>
+            <p>Lower interest rates.</p>
+          </div>
+          <div class="credit-card-tile">
+            <div class="credit-tile-top"><div class="credit-tile-chip"></div><span class="credit-tile-tag">SECURED</span></div>
+            <h3>Mortgage Loans</h3>
+            <p>Flexible tenure options.</p>
+          </div>
+          <div class="credit-card-tile">
+            <div class="credit-tile-top"><div class="credit-tile-chip"></div><span class="credit-tile-tag">EXPRESS</span></div>
+            <h3>Personal Loans</h3>
+            <p>Quick disbursement.</p>
+          </div>
+          <div class="credit-card-tile">
+            <div class="credit-tile-top"><div class="credit-tile-chip"></div><span class="credit-tile-tag">MSME</span></div>
+            <h3>Business Loans</h3>
+            <p>Growth capital focused.</p>
+          </div>
+        </div>
+
+        <div style="display:flex;gap:1rem;flex-wrap:wrap;">
+          <button type="button" class="btn btn-neopop" data-open-modal="eligibility-modal">
+            <span>Check Eligibility</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </button>
+          <a href="services.html#lending" class="btn btn-obsidian">Compare Credit Cards</a>
+        </div>
+      </div>
+
+      <div class="lending-photo-card">
+        <img src="assets/pen-on-notebook.png" alt="Fountain pen on loan documentation" />
+        <div class="roi-metal-badge">
+          <div>
+            <div class="roi-cap">Starting ROI for Home Loans</div>
+            <div style="font-size:0.78rem;color:#a1a1aa;">Competitive bank &amp; NBFC partner rates</div>
+          </div>
+          <div class="roi-val">7.10%</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 6: Why Choose Raah Capitals? -->
+  <section class="monolith-band">
+    <div class="container why-grid">
+      <div>
+        <h2 class="section-title">Why Choose Raah Capitals?</h2>
+
+        <div class="pillar-card">
+          <div class="pillar-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>
+          </div>
+          <div>
+            <h4>Informed Decisions</h4>
+            <p>We combine deep market analysis with data-driven insights to ensure your every move is backed by intelligence.</p>
+          </div>
+        </div>
+
+        <div class="pillar-card">
+          <div class="pillar-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+          </div>
+          <div>
+            <h4>Long-term Goals</h4>
+            <p>Our philosophy is built on sustainable growth. We don’t just look at the next quarter; we look at the next decade.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="monolith-metrics">
+        <div class="monolith-tile">
+          <div class="monolith-num">10+</div>
+          <div class="monolith-label">Years of Experience</div>
+        </div>
+        <div class="monolith-tile">
+          <div class="monolith-num">2k+</div>
+          <div class="monolith-label">Satisfied Clients</div>
+        </div>
+        <div class="monolith-tile">
+          <div class="monolith-num">200k+</div>
+          <div class="monolith-label">AUM</div>
+        </div>
+        <div class="monolith-tile">
+          <div class="monolith-num">98.5%</div>
+          <div class="monolith-label">Insurance Claim Settled</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 7: Who We Serve -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head center">
+        <h2 class="section-title">Financial Solutions for Everyone</h2>
+        <p class="section-sub">Tailored card-grade advisory memberships built around your personal, family, and enterprise stage.</p>
+      </div>
+
+      <div class="tier-grid">
+        <article class="tier-card">
+          <div class="tier-badge">HOUSEHOLDS</div>
+          <div>
+            <h4>Individuals and Families</h4>
+            <p>Personalized financial planning for life’s milestones — from marriage to retirement.</p>
+          </div>
+        </article>
+
+        <article class="tier-card">
+          <div class="tier-badge">ENTERPRISE</div>
+          <div>
+            <h4>MSME Owners</h4>
+            <p>Business-linked financial solutions: succession planning, employee benefits, treasury.</p>
+          </div>
+        </article>
+
+        <article class="tier-card">
+          <div class="tier-badge">PRACTICE</div>
+          <div>
+            <h4>Professionals</h4>
+            <p>Tailored financial structuring, tax efficiency, succession planning, and treasury advisory for independent professionals.</p>
+          </div>
+        </article>
+
+        <article class="tier-card">
+          <div class="tier-badge">INDEPENDENCE</div>
+          <div>
+            <h4>Women Investors</h4>
+            <p>Specialized guidance for women at every life stage — from first salary to independence.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 8: Success Stories -->
+  <section class="section section-banded">
+    <div class="container">
+      <div class="section-head center">
+        <h2 class="section-title">Success Stories</h2>
+      </div>
+
+      <div class="testimonials-grid">
+        <article class="story-card">
+          <p class="story-quote">&ldquo;Raah Capitals transformed our family’s approach to wealth. Their retirement planning was thorough and gave us peace of mind we never had before.&rdquo;</p>
+          <div class="story-author">
+            <img src="assets/team-member-men.png" alt="Vikram Sharma" class="author-avatar" />
+            <div>
+              <div class="author-name">Vikram Sharma</div>
+              <div class="author-role">CEO, Tech Solutions</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="story-card">
+          <p class="story-quote">&ldquo;The process for our business loan was seamless. They understood our growth projections and offered a customized repayment schedule.&rdquo;</p>
+          <div class="story-author">
+            <div class="author-initials">AI</div>
+            <div>
+              <div class="author-name">Ananya Iyer</div>
+              <div class="author-role">Founder, Green Estates</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="story-card">
+          <p class="story-quote">&ldquo;Their tax planning strategies saved us significantly this year. Truly expert advisors who care about their clients’ success.&rdquo;</p>
+          <div class="story-author">
+            <div class="author-initials">RM</div>
+            <div>
+              <div class="author-name">Rajesh Mehta</div>
+              <div class="author-role">Partner, Mehta &amp; Co.</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 9: Private Invitation CTA Card -->
+  <section class="invite-section">
+    <div class="container">
+      <div class="invite-card">
+        <div>
+          <h2>Ready to secure your financial future?</h2>
+          <p>Consult with a dedicated advisor today and start building the wealth you deserve.</p>
+        </div>
+        <button type="button" class="btn btn-neopop" data-open-modal="consultation-modal">
+          <span>Book a Free Consultation</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Architectural Footer -->
+  <footer class="site-footer" style="--logo-ink:#f4f4f5;--logo-bars:#ccf072;--logo-pill-text:#0b0b0e;">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo" aria-label="Raah Capitals">
+            <svg class="brand-logo-svg" viewBox="0 0 185 115" role="img" aria-label="Raah Capitals">
+              <rect class="logo-ink" x="4" y="12" width="11" height="72" rx="4" />
+              <path class="logo-stroke" d="M6 12 H58 M18 28 H62 M18 12 C48 12 48 44 18 44 L54 80" fill="none" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+              <rect class="logo-bars" x="18" y="56" width="9" height="28" rx="2.5" />
+              <rect class="logo-bars" x="30" y="68" width="9" height="16" rx="2.5" />
+              <text class="logo-ink" x="62" y="81" font-family="Plus Jakarta Sans, Montserrat, sans-serif" font-weight="800" font-size="48" letter-spacing="-1">aah</text>
+              <rect class="logo-ink" x="2" y="90" width="180" height="22" rx="2" />
+              <text class="logo-pill-text" x="92" y="106" text-anchor="middle" font-family="Plus Jakarta Sans, Montserrat, sans-serif" font-weight="700" font-size="16" letter-spacing="8">capitals</text>
+            </svg>
+          </a>
+          <p>Empowering generations through strategic wealth management and ethical financial solutions.</p>
+          <div class="footer-contact-mini">
+            <a href="tel:+918058054625">+91 80580 54625</a>
+            <a href="tel:+918094097051">809 409 7051</a>
+            <a href="mailto:info@raahcapitals.com">info@raahcapitals.com</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html#wealth-management">Wealth Management</a></li>
+            <li><a href="services.html#mutual-funds">Mutual Funds</a></li>
+            <li><a href="services.html#retirement-planning">Retirement Planning</a></li>
+            <li><a href="services.html#insurance-advisory">Insurance Advisory</a></li>
+            <li><a href="services.html#lending">Lending Solutions</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="services.html#about">About Us</a></li>
+            <li><a href="contacts.html#careers">Careers</a></li>
+            <li><a href="contacts.html">Contact</a></li>
+            <li><a href="services.html#insights">Press Room</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Legal &amp; Compliance</h4>
+          <ul class="footer-links">
+            <li><button type="button" data-open-modal="legal-modal" data-legal="privacy">Privacy Policy</button></li>
+            <li><button type="button" data-open-modal="legal-modal" data-legal="terms">Terms of Service</button></li>
+            <li><button type="button" data-open-modal="legal-modal" data-legal="disclaimer">Disclaimer</button></li>
+            <li><button type="button" data-open-modal="legal-modal" data-legal="sitemap">Sitemap</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-disclaimer">
+          Disclaimer: Mutual fund investments are subject to market risks. Please read all scheme-related documents carefully before investing. Past performance does not guarantee future results. Investments are subject to market risks, including possible loss of principal. Market &amp; bullion values displayed on cards are indicative illustrations.
+        </p>
+        <div class="footer-meta">
+          <span class="arn-pill">AMFI Registered: ARN-251250</span>
+          <span>&copy; 2024&ndash;2026 Raah Capitals. Registered Investment Advisor.</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modals -->
+  <div id="consultation-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="consult-modal-title">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div>
+          <h3 id="consult-modal-title">Book a Free Consultation</h3>
+          <p style="font-size:0.875rem;color:var(--text-secondary);">Speak directly with a Raah Capitals financial &amp; credit advisor.</p>
+        </div>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close">&times;</button>
+      </div>
+      <form data-consultation-form>
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="m-name">Full Name *</label>
+            <input id="m-name" name="name" type="text" class="form-control" placeholder="e.g. Vikram Sharma" required />
+          </div>
+          <div class="form-group">
+            <label for="m-phone">Phone Number *</label>
+            <input id="m-phone" name="phone" type="tel" class="form-control" placeholder="+91 98XXX XXXXX" required />
+          </div>
+          <div class="form-group full">
+            <label for="m-email">Email Address *</label>
+            <input id="m-email" name="email" type="email" class="form-control" placeholder="name@example.com" required />
+          </div>
+          <div class="form-group full">
+            <label for="m-service">Area of Interest</label>
+            <select id="m-service" name="service" class="form-control">
+              <option value="Wealth Management">Wealth Management</option>
+              <option value="Financial Planning">Financial Planning</option>
+              <option value="Mutual Fund Advisory">Mutual Fund Advisory</option>
+              <option value="Retirement Planning">Retirement Planning</option>
+              <option value="Insurance Advisory">Insurance Advisory</option>
+              <option value="Gold / Silver Bullion & Trading">Gold / Silver Bullion &amp; Trading</option>
+              <option value="Home / Mortgage / Business / Personal Loan">Home / Mortgage / Business / Personal Loan</option>
+            </select>
+          </div>
+          <div class="form-group full">
+            <label for="m-notes">Goals or Questions</label>
+            <textarea id="m-notes" name="notes" rows="3" class="form-control" placeholder="Tell us briefly about your investment or loan timeline..."></textarea>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-neopop" style="width:100%;">Request Callback</button>
+        <div class="form-feedback" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+
+  <div id="eligibility-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="elig-modal-title">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div>
+          <h3 id="elig-modal-title">Quick Loan Eligibility Check</h3>
+          <p style="font-size:0.875rem;color:var(--text-secondary);">Instant indicative borrowing capacity across Home, Mortgage, Personal &amp; Business Loans.</p>
+        </div>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close">&times;</button>
+      </div>
+      <form id="eligibility-form">
+        <div class="form-grid">
+          <div class="form-group full">
+            <label for="el-type">Loan Product</label>
+            <select id="el-type" name="loan_type" class="form-control">
+              <option value="Home Loan">Home Loan (from 7.10% ROI)</option>
+              <option value="Mortgage Loan">Mortgage Loan</option>
+              <option value="Personal Loan">Personal Loan</option>
+              <option value="Business Loan">Business Loan</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="el-income">Net Monthly Income (₹)</label>
+            <input id="el-income" name="income" type="number" class="form-control" value="120000" min="15000" required />
+          </div>
+          <div class="form-group">
+            <label for="el-emi">Existing Monthly EMIs (₹)</label>
+            <input id="el-emi" name="existing_emi" type="number" class="form-control" value="10000" min="0" required />
+          </div>
+          <div class="form-group full">
+            <label for="el-tenure">Preferred Tenure (Years)</label>
+            <input id="el-tenure" name="tenure" type="number" class="form-control" value="15" min="1" max="30" required />
+          </div>
+        </div>
+        <button type="submit" class="btn btn-neopop" style="width:100%;">Calculate Indicative Eligibility</button>
+        <div id="eligibility-result" class="form-feedback" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+
+  <div id="legal-modal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <h3 data-legal-title>Regulatory Information</h3>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close">&times;</button>
+      </div>
+      <div data-legal-body style="color:var(--text-secondary);font-size:0.95rem;line-height:1.7;"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

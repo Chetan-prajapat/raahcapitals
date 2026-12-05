@@ -1,0 +1,1541 @@
+/* ==========================================================================
+   Raah Capitals — CRED-Inspired Tactile Card & NeoPOP Design System
+   Dark (Default Obsidian Metal) & Light (Alabaster Editorial) Themes
+   ========================================================================== */
+
+:root {
+  /* Light Theme — Editorial Alabaster & Crisp NeoPOP Cards */
+  --bg-page: #f4f3ef;
+  --bg-surface: #ffffff;
+  --bg-surface-2: #eceae3;
+  --bg-glass: rgba(244, 243, 239, 0.88);
+
+  --text-primary: #111115;
+  --text-secondary: #52525b;
+  --text-muted: #71717a;
+  --text-heading: #0a0a0d;
+
+  /* Adaptive Brand Logo Colors (identical geometry & size across themes) */
+  --logo-ink: #173f82;
+  --logo-bars: #93bd39;
+  --logo-pill-text: #ffffff;
+
+  /* Brand & CRED Accents */
+  --accent-primary: #4e6b16;
+  --accent-lime: #ccf072;
+  --accent-gold: #b89242;
+  --accent-gold-soft: rgba(184, 146, 66, 0.14);
+  --accent-navy: #0c3474;
+
+  /* Tactile Card Surfaces */
+  --card-bg: #ffffff;
+  --card-border: #18181b;
+  --card-border-subtle: rgba(17, 17, 21, 0.12);
+  --neopop-shadow: 4px 4px 0px #111115;
+  --neopop-shadow-sm: 3px 3px 0px #111115;
+
+  /* 3D Metal Card Gradients */
+  --metal-card-1: linear-gradient(135deg, #121318 0%, #1d2230 52%, #0c3474 100%);
+  --metal-card-2: linear-gradient(135deg, #1b2216 0%, #2b381e 55%, #4d6700 100%);
+  --metal-card-gold: linear-gradient(135deg, #1e180d 0%, #443314 52%, #7c5c1d 100%);
+  --metal-card-silver: linear-gradient(135deg, #16181f 0%, #2c313d 52%, #4a5263 100%);
+  --metal-card-border: rgba(255, 255, 255, 0.18);
+
+  --terminal-bg: #111216;
+  --terminal-surface: #181a20;
+  --terminal-border: rgba(255, 255, 255, 0.1);
+
+  --footer-bg: #0b0b0e;
+  --footer-border: rgba(255, 255, 255, 0.1);
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+
+  --container-max: 1220px;
+  --transition: 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+[data-theme="dark"] {
+  /* Dark Theme — CRED Obsidian Brushed Metal */
+  --bg-page: #0a0a0d;
+  --bg-surface: #131419;
+  --bg-surface-2: #191b22;
+  --bg-glass: rgba(10, 10, 13, 0.86);
+
+  --text-primary: #f4f4f5;
+  --text-secondary: #a1a1aa;
+  --text-muted: #71717a;
+  --text-heading: #ffffff;
+
+  /* Same exact logo dimensions & letters, colors adapted for dark obsidian */
+  --logo-ink: #f4f4f5;
+  --logo-bars: #ccf072;
+  --logo-pill-text: #0a0a0d;
+
+  --accent-primary: #ccf072;
+  --accent-lime: #ccf072;
+  --accent-gold: #e2c07d;
+  --accent-gold-soft: rgba(226, 192, 125, 0.14);
+  --accent-navy: #60a5fa;
+
+  --card-bg: linear-gradient(160deg, #181a21 0%, #101116 100%);
+  --card-border: rgba(255, 255, 255, 0.2);
+  --card-border-subtle: rgba(255, 255, 255, 0.1);
+  --neopop-shadow: 4px 4px 0px #ccf072;
+  --neopop-shadow-sm: 3px 3px 0px rgba(226, 192, 125, 0.75);
+
+  --metal-card-1: linear-gradient(135deg, #181920 0%, #0f172a 55%, #0c3474 100%);
+  --metal-card-2: linear-gradient(135deg, #16181d 0%, #1f2419 55%, #374a13 100%);
+  --metal-card-gold: linear-gradient(135deg, #19140b 0%, #3a2b10 52%, #6d4f16 100%);
+  --metal-card-silver: linear-gradient(135deg, #151821 0%, #262b36 52%, #434c5e 100%);
+  --metal-card-border: rgba(255, 255, 255, 0.18);
+
+  --terminal-bg: #111217;
+  --terminal-surface: #181a22;
+  --terminal-border: rgba(255, 255, 255, 0.11);
+
+  --footer-bg: #050507;
+  --footer-border: rgba(255, 255, 255, 0.08);
+}
+
+/* Base Reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  transition: background-color var(--transition), color var(--transition);
+}
+
+h1, h2, h3, h4, h5, .font-display {
+  font-family: 'Syne', 'Montserrat', sans-serif;
+  color: var(--text-heading);
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+}
+
+.font-mono, .tabular-nums {
+  font-family: 'JetBrains Mono', 'Montserrat', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: all var(--transition);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* Print-only brand header (hidden on screen) */
+.print-brand-header {
+  display: none;
+}
+
+/* ==========================================================================
+   Sticky Glass Header (Fixed Logo Size & Geometry Across Themes)
+   ========================================================================== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--bg-glass);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--card-border-subtle);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  height: 76px;
+}
+
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.brand-logo-svg {
+  width: 74px;
+  height: 46px;
+  display: block;
+  flex-shrink: 0;
+}
+
+.brand-logo-svg .logo-ink {
+  fill: var(--logo-ink);
+  transition: fill var(--transition);
+}
+
+.brand-logo-svg .logo-stroke {
+  stroke: var(--logo-ink);
+  transition: stroke var(--transition);
+}
+
+.brand-logo-svg .logo-bars {
+  fill: var(--logo-bars);
+  transition: fill var(--transition);
+}
+
+.brand-logo-svg .logo-pill-text {
+  fill: var(--logo-pill-text);
+  transition: fill var(--transition);
+}
+
+.nav-desktop {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.3rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--card-border-subtle);
+  background: var(--bg-surface);
+}
+
+.nav-link {
+  padding: 0.5rem 1.05rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.nav-link:hover {
+  color: var(--text-heading);
+}
+
+.nav-link.active {
+  background: var(--text-heading);
+  color: var(--bg-page);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+/* CRED Tactile Theme Switcher */
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.48rem 0.9rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--card-border-subtle);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.theme-toggle:hover {
+  border-color: var(--accent-gold);
+  transform: translateY(-1px);
+}
+
+.theme-toggle svg { width: 15px; height: 15px; }
+.theme-icon-sun { display: none; }
+.theme-icon-moon { display: block; }
+[data-theme="dark"] .theme-icon-sun { display: block; color: #e2c07d; }
+[data-theme="dark"] .theme-icon-moon { display: none; }
+
+.theme-label-light { display: none; }
+.theme-label-dark { display: inline; }
+[data-theme="dark"] .theme-label-light { display: inline; }
+[data-theme="dark"] .theme-label-dark { display: none; }
+
+/* NeoPOP Tactile Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  padding: 0.85rem 1.55rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.925rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  border: 1.5px solid var(--card-border);
+  cursor: pointer;
+  transition: transform 0.16s ease, box-shadow 0.16s ease, background 0.2s ease;
+  white-space: nowrap;
+}
+
+.btn svg { width: 17px; height: 17px; flex-shrink: 0; }
+
+.btn-neopop {
+  background: var(--accent-lime);
+  color: #0b0b0e;
+  border-color: #111115;
+  box-shadow: 4px 4px 0px #111115;
+}
+
+[data-theme="dark"] .btn-neopop {
+  border-color: #ccf072;
+  box-shadow: 4px 4px 0px rgba(226, 192, 125, 0.85);
+}
+
+.btn-neopop:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px #111115;
+}
+
+[data-theme="dark"] .btn-neopop:hover {
+  box-shadow: 6px 6px 0px #e2c07d;
+}
+
+.btn-neopop:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0px #111115;
+}
+
+.btn-obsidian {
+  background: var(--bg-surface);
+  color: var(--text-heading);
+  border: 1.5px solid var(--card-border-subtle);
+}
+
+.btn-obsidian:hover {
+  border-color: var(--accent-gold);
+  transform: translateY(-2px);
+}
+
+.btn-sm {
+  padding: 0.54rem 1.1rem;
+  font-size: 0.85rem;
+}
+
+/* Mobile Menu */
+.mobile-menu-btn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--card-border-subtle);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  cursor: pointer;
+}
+
+.mobile-drawer {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: rgba(5, 5, 7, 0.72);
+  backdrop-filter: blur(8px);
+}
+
+.mobile-drawer.open { display: flex; justify-content: flex-end; }
+
+.mobile-drawer-panel {
+  width: min(320px, 88vw);
+  height: 100%;
+  background: var(--bg-surface);
+  border-left: 1px solid var(--card-border-subtle);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.mobile-drawer-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--card-border-subtle);
+}
+
+.mobile-nav-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+/* ==========================================================================
+   Hero — Editorial Luxury + Interactive 3D Metallic Card Deck
+   ========================================================================== */
+.hero {
+  position: relative;
+  padding: 4.5rem 0 5.5rem;
+  overflow: hidden;
+  border-bottom: 1px solid var(--card-border-subtle);
+}
+
+.hero-glow {
+  position: absolute;
+  width: 560px;
+  height: 560px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(226, 192, 125, 0.14), transparent 68%);
+  top: -160px;
+  right: -80px;
+  pointer-events: none;
+}
+
+.hero-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 3.5rem;
+  align-items: center;
+}
+
+.hero-title {
+  font-size: clamp(2.45rem, 4.7vw, 4rem);
+  font-weight: 800;
+  line-height: 1.06;
+  margin-bottom: 1.25rem;
+}
+
+.hero-title .gold-italic { color: var(--accent-gold); }
+[data-theme="dark"] .hero-title .lime-pop { color: var(--accent-lime); }
+[data-theme="light"] .hero-title .lime-pop { color: var(--accent-navy); }
+
+.hero-desc {
+  font-size: 1.08rem;
+  color: var(--text-secondary);
+  max-width: 540px;
+  margin-bottom: 2rem;
+  line-height: 1.7;
+}
+
+.hero-ctas {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 2.25rem;
+}
+
+.hero-contact-inline {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.65rem;
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+}
+
+.hero-contact-inline a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-weight: 600;
+}
+
+.hero-contact-inline a:hover {
+  color: var(--accent-gold);
+}
+
+.hero-stats-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--card-border-subtle);
+}
+
+.hero-stat-pill {
+  padding: 0.85rem 0.9rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface);
+  border: 1px solid var(--card-border-subtle);
+  transition: border-color var(--transition), transform var(--transition);
+}
+
+.hero-stat-pill:hover {
+  border-color: var(--accent-gold);
+  transform: translateY(-2px);
+}
+
+.hero-stat-pill strong {
+  display: block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 1.22rem;
+  font-weight: 700;
+  color: var(--text-heading);
+}
+
+.hero-stat-pill span {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* 3D Interactive CRED Metal Card */
+.card-stage {
+  position: relative;
+  perspective: 1200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.metal-card {
+  width: 100%;
+  max-width: 460px;
+  aspect-ratio: 1.586 / 1;
+  border-radius: 22px;
+  padding: 1.75rem 1.85rem;
+  background: var(--metal-card-1);
+  border: 1px solid var(--metal-card-border);
+  color: #f8fafc;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 28px 65px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+  transform-style: preserve-3d;
+  transition: transform 0.22s ease-out, box-shadow 0.25s ease;
+  cursor: pointer;
+}
+
+.metal-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at var(--mx, 75%) var(--my, 20%), rgba(255, 255, 255, 0.22), transparent 55%);
+  pointer-events: none;
+}
+
+.metal-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: repeating-linear-gradient(115deg, rgba(255,255,255,0.03) 0px, rgba(255,255,255,0.03) 1px, transparent 1px, transparent 8px);
+  pointer-events: none;
+}
+
+.metal-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  z-index: 2;
+}
+
+.metal-chip {
+  width: 44px;
+  height: 32px;
+  border-radius: 7px;
+  background: linear-gradient(135deg, #f3dc9c 0%, #c69a44 50%, #f1d489 100%);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.metal-tier {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #e2c07d;
+  border: 1px solid rgba(226, 192, 125, 0.4);
+  padding: 0.25rem 0.65rem;
+  border-radius: var(--radius-pill);
+}
+
+.metal-card-mid {
+  position: relative;
+  z-index: 2;
+}
+
+.metal-card-label {
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: rgba(241, 245, 249, 0.68);
+  margin-bottom: 0.25rem;
+}
+
+.metal-card-number {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: clamp(1.35rem, 2.3vw, 1.85rem);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #ffffff;
+}
+
+.metal-card-foot {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  position: relative;
+  z-index: 2;
+}
+
+.metal-meta small {
+  display: block;
+  font-size: 0.66rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(226, 232, 240, 0.65);
+}
+
+.metal-meta strong {
+  font-family: 'Syne', sans-serif;
+  font-size: 0.95rem;
+  letter-spacing: 0.03em;
+  color: #ffffff;
+}
+
+.card-deck-secondary {
+  width: 100%;
+  max-width: 460px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.85rem;
+}
+
+.tactile-mini-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--card-border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1rem 1.15rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  transition: transform var(--transition), border-color var(--transition);
+}
+
+.tactile-mini-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent-gold);
+}
+
+.tactile-mini-card .k {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+}
+
+.tactile-mini-card .v {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-heading);
+}
+
+/* ==========================================================================
+   Section Headers & Tactile Card Grids
+   ========================================================================== */
+.section {
+  padding: 5.5rem 0;
+}
+
+.section-banded {
+  background: var(--bg-surface-2);
+  border-top: 1px solid var(--card-border-subtle);
+  border-bottom: 1px solid var(--card-border-subtle);
+}
+
+.section-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-bottom: 3rem;
+  flex-wrap: wrap;
+}
+
+.section-head.center {
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 680px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.section-title {
+  font-size: clamp(1.55rem, 3.3vw, 2.75rem);
+  font-weight: 800;
+  overflow-wrap: break-word;
+}
+
+.section-sub {
+  color: var(--text-secondary);
+  max-width: 560px;
+  font-size: 1.02rem;
+}
+
+/* ==========================================================================
+   Trading Charts, Gold Matka & Chandi Matka — Tactile Metal Card Deck
+   ========================================================================== */
+.markets-deck {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr 1fr;
+  gap: 1.25rem;
+  perspective: 1200px;
+}
+
+.market-metal-card {
+  border-radius: 22px;
+  padding: 1.75rem;
+  color: #f8fafc;
+  border: 1px solid var(--metal-card-border);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.25rem;
+  box-shadow: 0 24px 55px rgba(0, 0, 0, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+  transform-style: preserve-3d;
+  transition: transform 0.22s ease-out, box-shadow 0.25s ease;
+}
+
+.market-metal-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at var(--mx, 75%) var(--my, 20%), rgba(255, 255, 255, 0.18), transparent 56%);
+  pointer-events: none;
+}
+
+.market-card-chart { background: var(--metal-card-1); }
+.market-card-gold { background: var(--metal-card-gold); }
+.market-card-silver { background: var(--metal-card-silver); }
+
+.market-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  position: relative;
+  z-index: 2;
+}
+
+.market-badge {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.28rem 0.7rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.market-tf-tabs {
+  display: inline-flex;
+  gap: 0.25rem;
+  background: rgba(0, 0, 0, 0.35);
+  padding: 0.2rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.market-tf-btn {
+  padding: 0.22rem 0.6rem;
+  border-radius: var(--radius-pill);
+  border: none;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.7);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.market-tf-btn.active {
+  background: #ccf072;
+  color: #0b0b0e;
+}
+
+.market-price-row {
+  position: relative;
+  z-index: 2;
+}
+
+.market-price-row .title {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.3rem;
+}
+
+.market-price-row .price {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 1.85rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.market-delta {
+  display: inline-block;
+  margin-left: 0.5rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #ccf072;
+}
+
+.trading-svg-wrap {
+  position: relative;
+  z-index: 2;
+  background: rgba(0, 0, 0, 0.26);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 14px;
+  padding: 0.75rem 0.75rem 0.4rem;
+}
+
+.trading-svg {
+  width: 100%;
+  height: 120px;
+  display: block;
+}
+
+.matka-emblem-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  position: relative;
+  z-index: 2;
+}
+
+.matka-pot-box {
+  width: 72px;
+  height: 72px;
+  border-radius: 16px;
+  background: rgba(0, 0, 0, 0.28);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.matka-sparkline {
+  width: 100%;
+  height: 58px;
+  display: block;
+}
+
+.market-card-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  font-size: 0.8rem;
+  color: rgba(241, 245, 249, 0.78);
+  position: relative;
+  z-index: 2;
+}
+
+/* ==========================================================================
+   Wealth Card Deck (Bento Metal + Matte Cards)
+   ========================================================================== */
+.cred-wealth-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr 1fr;
+  gap: 1.25rem;
+}
+
+.cred-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 1.85rem;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+}
+
+.cred-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--accent-gold);
+  box-shadow: 0 22px 45px rgba(0, 0, 0, 0.18);
+}
+
+.cred-card-serial {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  color: var(--text-muted);
+  margin-bottom: 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cred-card.cred-card-featured {
+  grid-row: span 2;
+  background: var(--metal-card-1);
+  color: #ffffff;
+  border: 1px solid var(--metal-card-border);
+  padding: 2.25rem;
+}
+
+.cred-card.cred-card-featured .cred-card-serial { color: #e2c07d; }
+.cred-card.cred-card-featured h4 { color: #ffffff; font-size: 1.75rem; margin-bottom: 0.85rem; }
+.cred-card.cred-card-featured p { color: rgba(241, 245, 249, 0.88); font-size: 1.02rem; line-height: 1.7; }
+
+.cred-card h3 { font-size: 1.22rem; margin-bottom: 0.55rem; }
+.cred-card p { color: var(--text-secondary); font-size: 0.94rem; margin-bottom: 1.25rem; }
+
+.card-action-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent-gold);
+}
+
+[data-theme="dark"] .card-action-link { color: var(--accent-lime); }
+.card-action-link:hover { gap: 0.75rem; }
+
+/* ==========================================================================
+   Calculator Terminal (CRED Black-Card Instrument Panel)
+   ========================================================================== */
+.calc-terminal {
+  background: var(--terminal-bg);
+  color: #f4f4f5;
+  border-radius: var(--radius-xl);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  overflow: hidden;
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.35);
+}
+
+.calc-terminal-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.25rem 2rem;
+  border-bottom: 1px solid var(--terminal-border);
+  background: rgba(255, 255, 255, 0.02);
+  flex-wrap: wrap;
+}
+
+.calc-terminal-bar h3 { color: #ffffff; font-size: 1.25rem; }
+
+.calc-print-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.48rem 0.95rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.06);
+  color: #f4f4f5;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.calc-print-btn:hover { border-color: var(--accent-lime); color: var(--accent-lime); }
+
+.calc-body { display: grid; grid-template-columns: 1.15fr 0.85fr; }
+
+.calc-controls {
+  padding: 2rem;
+  border-right: 1px solid var(--terminal-border);
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+  min-width: 0;
+}
+
+.calc-field-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.65rem;
+}
+
+.calc-field-head label { font-size: 0.92rem; font-weight: 600; color: #e4e4e7; }
+
+.calc-input-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: #1c1f29;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 8px;
+  padding: 0.35rem 0.7rem;
+}
+
+.calc-input-wrap span { font-size: 0.85rem; color: #a1a1aa; }
+
+.calc-num-input {
+  width: 92px;
+  background: transparent;
+  border: none;
+  color: #ccf072;
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-align: right;
+  outline: none;
+}
+
+.calc-range { width: 100%; accent-color: #ccf072; cursor: pointer; }
+
+.calc-range-limits {
+  display: flex;
+  justify-content: space-between;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  color: #71717a;
+  margin-top: 0.3rem;
+}
+
+.calc-select-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.calc-select-label { display: block; font-size: 0.85rem; font-weight: 600; color: #e4e4e7; margin-bottom: 0.45rem; }
+
+.calc-select {
+  width: 100%;
+  padding: 0.68rem 0.9rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: #1c1f29;
+  color: #ffffff;
+  font-size: 0.92rem;
+  cursor: pointer;
+}
+
+.calc-results {
+  padding: 2rem;
+  background: #161820;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.25rem;
+  min-width: 0;
+}
+
+.calc-primary-metric {
+  background: linear-gradient(145deg, #1e222e 0%, #141720 100%);
+  border: 1px solid rgba(226, 192, 125, 0.35);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+}
+
+.calc-primary-metric .label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.74rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #e2c07d;
+  margin-bottom: 0.35rem;
+}
+
+.calc-primary-metric .amount {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: clamp(1.9rem, 3vw, 2.55rem);
+  font-weight: 700;
+  color: #ccf072;
+}
+
+.calc-primary-metric .sub { font-size: 0.875rem; color: #a1a1aa; margin-top: 0.25rem; }
+
+.calc-breakdown-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem; }
+
+.calc-stat-box {
+  background: #1c1f28;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: var(--radius-md);
+  padding: 1rem 1.15rem;
+}
+
+.calc-stat-box .label { font-size: 0.76rem; color: #a1a1aa; margin-bottom: 0.25rem; }
+.calc-stat-box .val { font-family: 'JetBrains Mono', monospace; font-size: 1.12rem; font-weight: 700; color: #ffffff; }
+
+.calc-ratio-bar {
+  height: 10px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+  display: flex;
+  margin-top: 0.7rem;
+}
+
+.calc-ratio-principal { background: #60a5fa; transition: width 0.3s ease; }
+.calc-ratio-interest { background: #ccf072; transition: width 0.3s ease; }
+.calc-ratio-legend { display: flex; justify-content: space-between; font-size: 0.78rem; color: #a1a1aa; margin-top: 0.45rem; }
+
+.calc-disclaimer {
+  padding: 1.2rem 2rem;
+  border-top: 1px solid var(--terminal-border);
+  background: #0e1015;
+  font-size: 0.8rem;
+  color: #8b8d98;
+  line-height: 1.6;
+}
+
+.calc-disclaimer h4 { color: #e4e4e7; font-size: 0.85rem; margin-bottom: 0.3rem; }
+
+/* ==========================================================================
+   Lending Credit Cards Showcase
+   ========================================================================== */
+.lending-layout { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 3rem; align-items: center; }
+.credit-deck { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1.85rem 0 2.25rem; }
+
+.credit-card-tile {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.35rem;
+  position: relative;
+  transition: all var(--transition);
+}
+
+.credit-card-tile:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent-gold);
+  box-shadow: var(--neopop-shadow-sm);
+}
+
+.credit-tile-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.9rem; }
+.credit-tile-chip { width: 28px; height: 20px; border-radius: 4px; background: linear-gradient(135deg, #e2c07d, #9f792f); }
+.credit-tile-tag { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; color: var(--text-muted); text-transform: uppercase; }
+.credit-card-tile h3 { font-size: 1.08rem; margin-bottom: 0.3rem; }
+.credit-card-tile p { font-size: 0.88rem; color: var(--text-secondary); }
+
+.lending-photo-card {
+  position: relative;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  border: 1px solid var(--card-border-subtle);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.25);
+}
+
+.lending-photo-card img { width: 100%; height: 450px; object-fit: cover; }
+
+.roi-metal-badge {
+  position: absolute;
+  left: 1.25rem;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  background: rgba(13, 14, 19, 0.9);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(204, 240, 114, 0.35);
+  border-radius: var(--radius-md);
+  padding: 1.25rem 1.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  color: #ffffff;
+}
+
+.roi-metal-badge .roi-val { font-family: 'JetBrains Mono', monospace; font-size: 2.25rem; font-weight: 700; color: #ccf072; line-height: 1; }
+.roi-metal-badge .roi-cap { font-size: 0.9rem; font-weight: 600; color: #e4e4e7; }
+
+/* ==========================================================================
+   Why Choose Raah Capitals (Obsidian Monolith Band)
+   ========================================================================== */
+.monolith-band {
+  background: #0b0c10;
+  color: #ffffff;
+  padding: 6rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.monolith-band h2, .monolith-band h4 { color: #ffffff; }
+.why-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3.5rem; align-items: center; }
+
+.pillar-card {
+  display: flex;
+  gap: 1.1rem;
+  padding: 1.35rem;
+  border-radius: var(--radius-md);
+  background: #14161d;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  margin-top: 1.15rem;
+}
+
+.pillar-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: rgba(204, 240, 114, 0.14);
+  color: #ccf072;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.pillar-card h4 { font-size: 1.12rem; margin-bottom: 0.35rem; }
+.pillar-card p { font-size: 0.93rem; color: #a1a1aa; }
+.monolith-metrics { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+
+.monolith-tile {
+  background: linear-gradient(155deg, #171922 0%, #101117 100%);
+  border: 1px solid rgba(226, 192, 125, 0.25);
+  border-radius: var(--radius-lg);
+  padding: 2rem 1.5rem;
+  text-align: center;
+  transition: transform var(--transition), border-color var(--transition);
+}
+
+.monolith-tile:hover { transform: translateY(-4px); border-color: #ccf072; }
+.monolith-num { font-family: 'JetBrains Mono', monospace; font-size: clamp(2rem, 3.2vw, 2.75rem); font-weight: 700; color: #ccf072; margin-bottom: 0.4rem; }
+.monolith-label { font-size: 0.9rem; color: #e4e4e7; font-weight: 600; }
+
+/* ==========================================================================
+   Who We Serve & Success Stories
+   ========================================================================== */
+.tier-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.15rem; }
+
+.tier-card {
+  background: var(--metal-card-1);
+  color: #ffffff;
+  border-radius: var(--radius-lg);
+  padding: 1.85rem 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.25rem;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.tier-card:nth-child(2n) { background: var(--metal-card-2); }
+.tier-card:hover { transform: translateY(-5px); box-shadow: 0 22px 45px rgba(0, 0, 0, 0.28); }
+.tier-card h4 { color: #ffffff; font-size: 1.18rem; margin-bottom: 0.6rem; }
+.tier-card p { color: rgba(241, 245, 249, 0.82); font-size: 0.92rem; }
+.tier-badge { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase; color: #e2c07d; }
+
+.testimonials-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.35rem; }
+
+.story-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.5rem;
+  transition: transform var(--transition), border-color var(--transition);
+}
+
+.story-card:hover { transform: translateY(-4px); border-color: var(--accent-gold); }
+.story-quote { color: var(--text-secondary); font-size: 0.97rem; line-height: 1.75; }
+.story-author { display: flex; align-items: center; gap: 0.85rem; padding-top: 1rem; border-top: 1px solid var(--card-border-subtle); }
+.author-avatar { width: 48px; height: 48px; border-radius: 50%; object-fit: cover; border: 2px solid var(--accent-gold); }
+.author-initials { width: 48px; height: 48px; border-radius: 50%; background: var(--accent-gold-soft); color: var(--accent-gold); display: flex; align-items: center; justify-content: center; font-family: 'Syne', sans-serif; font-weight: 700; }
+.author-name { font-weight: 700; color: var(--text-heading); font-size: 0.95rem; }
+.author-role { font-size: 0.82rem; color: var(--text-muted); }
+
+/* ==========================================================================
+   Invitation CTA Card & Footer
+   ========================================================================== */
+.invite-section { padding: 2rem 0 5.5rem; }
+
+.invite-card {
+  background: var(--metal-card-1);
+  color: #ffffff;
+  border: 1px solid rgba(226, 192, 125, 0.35);
+  border-radius: var(--radius-xl);
+  padding: 3.5rem 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  flex-wrap: wrap;
+  box-shadow: 0 28px 65px rgba(0, 0, 0, 0.25);
+}
+
+.invite-card h2 { color: #ffffff; font-size: clamp(1.7rem, 2.9vw, 2.35rem); margin-bottom: 0.65rem; }
+.invite-card p { color: rgba(241, 245, 249, 0.85); max-width: 540px; }
+
+.site-footer {
+  background: var(--footer-bg);
+  color: #a1a1aa;
+  padding: 4.5rem 0 2.5rem;
+  border-top: 1px solid var(--footer-border);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 2.5rem;
+  padding-bottom: 3rem;
+  border-bottom: 1px solid var(--footer-border);
+}
+
+.footer-brand p { margin-top: 1rem; font-size: 0.92rem; max-width: 310px; }
+.footer-contact-mini { margin-top: 1.15rem; display: flex; flex-direction: column; gap: 0.4rem; font-size: 0.875rem; }
+.footer-contact-mini a:hover { color: #ccf072; }
+
+.footer-col h4 {
+  color: #ffffff;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  margin-bottom: 1.15rem;
+}
+
+.footer-links { list-style: none; display: flex; flex-direction: column; gap: 0.65rem; }
+.footer-links a, .footer-links button { background: none; border: none; padding: 0; color: #a1a1aa; font-size: 0.9rem; cursor: pointer; text-align: left; }
+.footer-links a:hover, .footer-links button:hover { color: #ccf072; }
+
+.footer-bottom { padding-top: 2rem; display: flex; flex-direction: column; gap: 1rem; }
+.footer-disclaimer { font-size: 0.8rem; color: #71717a; line-height: 1.65; }
+.footer-meta { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; font-size: 0.85rem; }
+.arn-pill {
+  padding: 0.32rem 0.85rem;
+  border-radius: var(--radius-pill);
+  background: rgba(204, 240, 114, 0.12);
+  color: #ccf072;
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 700;
+  font-size: 0.8rem;
+}
+
+/* ==========================================================================
+   Subpages, Tabs, Forms & Modals
+   ========================================================================== */
+.page-hero { padding: 4rem 0 3.25rem; border-bottom: 1px solid var(--card-border-subtle); }
+.page-hero h1 { font-size: clamp(2.1rem, 3.8vw, 3.1rem); margin-bottom: 0.85rem; }
+.page-hero p { max-width: 640px; color: var(--text-secondary); font-size: 1.05rem; }
+
+.tab-bar {
+  display: inline-flex;
+  gap: 0.4rem;
+  padding: 0.35rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--card-border-subtle);
+  border-radius: var(--radius-pill);
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.tab-btn { padding: 0.6rem 1.2rem; border-radius: var(--radius-pill); border: none; background: transparent; color: var(--text-secondary); font-weight: 700; font-size: 0.88rem; cursor: pointer; }
+.tab-btn.active { background: var(--accent-lime); color: #0b0b0e; }
+.tab-panel { display: none; }
+.tab-panel.active { display: block; }
+
+.contact-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 2.25rem; align-items: start; }
+.contact-card { background: var(--card-bg); border: 1px solid var(--card-border-subtle); border-radius: var(--radius-xl); padding: 2rem; }
+.contact-info-list { display: flex; flex-direction: column; gap: 0.9rem; margin-top: 1.5rem; }
+.contact-info-item { padding: 1rem; border-radius: var(--radius-md); background: var(--bg-surface-2); border: 1px solid var(--card-border-subtle); }
+.contact-info-item strong { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent-gold); margin-bottom: 0.2rem; }
+.contact-info-item a, .contact-info-item span { font-weight: 700; color: var(--text-heading); }
+
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.form-group { display: flex; flex-direction: column; gap: 0.4rem; margin-bottom: 1rem; }
+.form-group.full { grid-column: 1 / -1; }
+.form-group label { font-size: 0.85rem; font-weight: 600; color: var(--text-heading); }
+.form-control { padding: 0.78rem 1rem; border-radius: 8px; border: 1px solid var(--card-border-subtle); background: var(--bg-surface-2); color: var(--text-primary); font-size: 0.95rem; outline: none; }
+.form-control:focus { border-color: var(--accent-gold); }
+
+.process-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.15rem; }
+.process-step { background: var(--card-bg); border: 1px solid var(--card-border-subtle); border-radius: var(--radius-lg); padding: 1.6rem; }
+.process-num { font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; font-weight: 700; color: var(--accent-gold); margin-bottom: 0.65rem; }
+
+.modal-backdrop { position: fixed; inset: 0; z-index: 300; background: rgba(5, 5, 8, 0.78); backdrop-filter: blur(8px); display: none; align-items: center; justify-content: center; padding: 1.25rem; }
+.modal-backdrop.open { display: flex; }
+.modal-dialog { width: 100%; max-width: 560px; max-height: 90vh; overflow-y: auto; background: var(--bg-surface); border: 1px solid var(--card-border-subtle); border-radius: var(--radius-xl); padding: 2rem; }
+.modal-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1.25rem; padding-bottom: 0.9rem; border-bottom: 1px solid var(--card-border-subtle); }
+.modal-close { width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--card-border-subtle); background: var(--bg-surface-2); color: var(--text-primary); cursor: pointer; font-size: 1.15rem; display: flex; align-items: center; justify-content: center; }
+
+.form-feedback { display: none; margin-top: 1rem; padding: 1rem 1.15rem; border-radius: var(--radius-md); background: rgba(204, 240, 114, 0.14); border: 1px solid var(--accent-gold); color: var(--text-heading); font-size: 0.92rem; }
+.form-feedback.visible { display: block; }
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .hero-grid, .lending-layout, .why-grid, .calc-body, .contact-grid { grid-template-columns: 1fr; }
+  .calc-controls { border-right: none; border-bottom: 1px solid var(--terminal-border); }
+  .cred-wealth-grid, .markets-deck { grid-template-columns: 1fr 1fr; }
+  .cred-card.cred-card-featured, .market-card-chart { grid-column: span 2; grid-row: span 1; }
+  .tier-grid, .process-grid { grid-template-columns: 1fr 1fr; }
+  .testimonials-grid { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 920px) {
+  .nav-desktop, .header-cta-desktop { display: none; }
+  .mobile-menu-btn { display: inline-flex; }
+}
+
+@media (max-width: 768px) {
+  .section { padding: 4rem 0; }
+  .hero-title { font-size: 2.1rem; }
+  .section-title { font-size: 1.52rem; }
+  .hero-stats-strip { grid-template-columns: 1fr 1fr; }
+  .calc-controls, .calc-results { padding: 1.25rem; }
+  .calc-terminal-bar, .calc-disclaimer { padding: 1.15rem 1.25rem; }
+  .calc-num-input { width: 74px; }
+  .cred-wealth-grid, .markets-deck, .credit-deck, .tier-grid, .process-grid,
+  .monolith-metrics, .calc-select-row, .calc-breakdown-grid,
+  .form-grid, .footer-grid, .card-deck-secondary {
+    grid-template-columns: 1fr;
+  }
+  .cred-card.cred-card-featured, .market-card-chart { grid-column: span 1; }
+  .invite-card { padding: 2.25rem 1.5rem; }
+}
+
+/* ==========================================================================
+   Strict Print Styles — Brand Logo Header + Calculator Only
+   ========================================================================== */
+@media print {
+  @page {
+    margin: 14mm;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* Hide everything except the print brand header and the calculator section */
+  body > *:not(.print-brand-header):not(.print-calc-section) {
+    display: none !important;
+  }
+
+  .print-brand-header {
+    display: flex !important;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 12px;
+    margin-bottom: 18px;
+    border-bottom: 2px solid #0c3474;
+  }
+
+  .print-brand-header .brand-logo-svg {
+    --logo-ink: #0c3474;
+    --logo-bars: #6d8431;
+    --logo-pill-text: #ffffff;
+  }
+
+  .print-brand-meta {
+    text-align: right;
+    font-size: 11px;
+    color: #334155;
+    line-height: 1.45;
+  }
+
+  .print-calc-section {
+    padding: 0 !important;
+    background: #ffffff !important;
+    border: none !important;
+  }
+
+  .print-calc-section .section-head,
+  .print-calc-section .tab-bar,
+  .print-calc-section .tab-panel:not(.active),
+  .calc-print-btn,
+  .no-print {
+    display: none !important;
+  }
+
+  .calc-terminal {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    border: 1.5px solid #cbd5e1 !important;
+    box-shadow: none !important;
+  }
+
+  .calc-terminal-bar {
+    background: #0c3474 !important;
+    color: #ffffff !important;
+    padding: 12px 16px !important;
+  }
+
+  .calc-terminal-bar h3 { color: #ffffff !important; }
+
+  .calc-controls, .calc-results {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    border-color: #cbd5e1 !important;
+    padding: 16px !important;
+  }
+
+  .calc-field-head label, .calc-select-label { color: #0f172a !important; }
+
+  .calc-input-wrap, .calc-select {
+    background: #f8fafc !important;
+    color: #0f172a !important;
+    border-color: #cbd5e1 !important;
+  }
+
+  .calc-num-input { color: #0c3474 !important; }
+
+  .calc-primary-metric, .calc-stat-box {
+    background: #f8fafc !important;
+    border: 1px solid #cbd5e1 !important;
+    color: #0f172a !important;
+  }
+
+  .calc-primary-metric .label { color: #4e6b16 !important; }
+  .calc-primary-metric .amount, .calc-stat-box .val { color: #0c3474 !important; }
+  .calc-primary-metric .sub, .calc-stat-box .label, .calc-ratio-legend { color: #475569 !important; }
+
+  .calc-disclaimer {
+    background: #f8fafc !important;
+    color: #475569 !important;
+    border-top: 1px solid #cbd5e1 !important;
+  }
+
+  .calc-disclaimer h4 { color: #0f172a !important; }
+}
